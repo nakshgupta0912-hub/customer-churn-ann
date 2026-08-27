@@ -87,39 +87,7 @@ A classification threshold of **0.30** is also explored to improve the model's a
 | `requirements.txt`         | Python dependencies         |
 | `README.md`                | Project documentation       |
 
-## How to Run
 
-Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-Move into the project directory:
-
-```bash
-cd customer-churn-ann
-```
-
-Install the dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Launch Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-Open:
-
-```text
-customer_churn_ann.ipynb
-```
-
-and run the cells.
 
 ## Future Improvements
 
