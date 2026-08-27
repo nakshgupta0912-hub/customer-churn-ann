@@ -1,4 +1,3 @@
-# customer-churn-ann
 # Customer Churn Prediction Using ANN
 
 ## Project Overview
